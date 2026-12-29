@@ -1,0 +1,6 @@
+department,orders,avg_approval_days,late_payment_pct
+Operations,964,9.7,27.0
+Marketing,1043,3.0,12.0
+IT,978,2.9,9.9
+HR,981,2.9,9.6
+Finance,1034,2.9,10.3
